@@ -1,0 +1,20 @@
+CLEAN-ROOM REPRODUCTION OF EVERY COMMITTED TABLE
+===============================================
+Method: the package was copied into an empty directory containing nothing but its own
+files (no ../data-silo-trap, no local CSVs), the committed tables were moved aside, and
+every script was re-run from scratch:
+  step 1  A8_enrich.py                      (it writes A8_lambda_sweep.csv, which A8b reads)
+  step 2  the remaining 18 scripts, eight at a time
+  step 3  run_A.py --verify-only            -> 24/24 passed
+  step 4  every committed CSV reloaded and compared with the regenerated one
+Criterion: identical shape and maximum relative deviation below 1e-9. Values only, not
+bytes -- pandas prints a different number of decimals across versions.
+
+Result: 41 CSV compared, 0 not OK; regression 24/24 passed; largest relative
+deviation across all 41 files and all numeric columns: 0.00e+00.
+Wall clock: about 8 min (single machine, 8 jobs in parallel; the long poles are
+A6_phase_fine 5.4 min, A14_coverage 3.7 min, A8_wL_full 3.7 min and run_A 1.5 min).
+
+Per-file deviation (all zero at 1e-9):
+  A10_paths.csv                     OK    A9b_floor.csv                    OK
+  (full list reproduced by re-running the comparison in step 4)

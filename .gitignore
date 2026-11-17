@@ -1,0 +1,17 @@
+# Working files that are not part of the replication package
+_logs/
+_numbers.json
+_A9_W.npy
+_probe_cond.py
+_collect.py
+_run_all.py
+
+# Built artefacts that the README regenerates
+Paper_A/*.docx
+
+# Python / OS noise
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+~$*

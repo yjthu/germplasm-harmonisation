@@ -1,0 +1,6 @@
+source,w_H,w_M,w_L
+FARSYS baseline (assumption),0.03,0.15,0.82
+"China 2023, integrated-only as H (lower w_L)",0.016511867905056758,0.07762871230363488,0.9058594197913084
+"China 2023, own-breeding split (upper w_L)",0.016511867905056758,0.04082100676527921,0.942667125329664
+"India, 10-15% of ~550 firms do R&D (upper)",0.02,0.13,0.85
+India (lower),0.01,0.09,0.9

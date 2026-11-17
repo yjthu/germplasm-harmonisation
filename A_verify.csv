@@ -1,0 +1,25 @@
+check,value,expected,pass
+"T100 at c=0, published shares",0.21822967846154134,0.21823,True
+"trough depth, published shares",-0.0032142842134712662,-0.00321,True
+"trough depth, China w_L=0.906",-0.007713957641430569,-0.00771,True
+"trough depth, China w_L=0.943",-0.01051182062240097,-0.01051,True
+"trough depth, India w_L=0.85",-0.004442854417374603,-0.00444,True
+"trough depth, India w_L=0.90",-0.006926585674649877,-0.00693,True
+"trough location, China w_L=0.906",0.34,0.34,True
+"break-even kappa, published shares",0.09463627670462435,0.09464,True
+"break-even kappa, China w_L=0.906",0.07985638943734884,0.07986,True
+"break-even kappa, China w_L=0.943",0.07309637999296809,0.0731,True
+trough at lambda=0.15,-0.00010206357321419779,-0.0001,True
+trough at lambda=0.50,-0.03702266512282272,-0.03702,True
+trough under distance channel,-0.008630476487338709,-0.00863,True
+analytic vs numerical dW/dc (max),0.0002381014512305435,0.0,True
+pool channel at c=0.01,-0.07222659826793007,-0.07223,True
+"NPV ratio, T=1, 5-year horizon",1.7738465836615067,1.77385,True
+"NPV ratio, T=5, 5-year horizon",1.089876800324631,1.08988,True
+"NPV ratio, T=10, 5-year horizon",0.8946939188566142,0.89469,True
+two kernels agree (max |dW|),5.551115123125783e-17,0.0,True
+"bridge cost, T=5",0.014211170625052621,0.014211,True
+"bridge cost, T=10",0.030343582548029,0.030344,True
+coverage kernel nests at K0=0,1.6653345369377348e-16,0.0,True
+"quality floor value, no coverage",0.015718039181421374,0.01574,True
+"quality floor value, K0=0.02",0.0026927861717342917,0.0027,True

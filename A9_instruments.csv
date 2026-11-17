@@ -1,0 +1,6 @@
+instrument,cost,dW_terminal,dW_mean_path,bc_terminal,bc_path,note
+compatibility investment (all at once),0.039112,0.07972743801420536,0.00821643843974949,2.038439302879049,0.21007461750228804,"κ per firm, one-off; 5-year phase-in"
+adoption subsidy s=0.39,0.039112,0.001023880025729797,0.001023880025729797,0.02617815569978004,0.02617815569978004,convention (b) transfer counted as welfare
+"adoption subsidy s=0.39, resource-cost",0.039112,-0.006597479685410873,-0.006597479685410873,-0.16868172646274476,-0.16868172646274476,"convention (a) real cost F, transfer excluded"
+"quality floor (H,M only in pool)",0.0,0.015379814520162854,0.015379814520162854,,,"regulatory, no budget line"
+compatibility + floor,0.039112,0.23837964405847237,0.23837964405847237,6.0947955629595105,6.0947955629595105,terminal only; path not additive

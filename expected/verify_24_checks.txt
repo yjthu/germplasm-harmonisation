@@ -1,0 +1,28 @@
+check                                            value    expected  status
+------------------------------------------------------------------------------
+T100 at c=0, published shares                  0.21823     0.21823    PASS
+trough depth, published shares                -0.00321    -0.00321    PASS
+trough depth, China w_L=0.906                 -0.00771    -0.00771    PASS
+trough depth, China w_L=0.943                 -0.01051    -0.01051    PASS
+trough depth, India w_L=0.85                  -0.00444    -0.00444    PASS
+trough depth, India w_L=0.90                  -0.00693    -0.00693    PASS
+trough location, China w_L=0.906               0.34000     0.34000    PASS
+break-even kappa, published shares             0.09464     0.09464    PASS
+break-even kappa, China w_L=0.906              0.07986     0.07986    PASS
+break-even kappa, China w_L=0.943              0.07310     0.07310    PASS
+trough at lambda=0.15                         -0.00010    -0.00010    PASS
+trough at lambda=0.50                         -0.03702    -0.03702    PASS
+trough under distance channel                 -0.00863    -0.00863    PASS
+analytic vs numerical dW/dc (max)              0.00024     0.00000    PASS
+pool channel at c=0.01                        -0.07223    -0.07223    PASS
+NPV ratio, T=1, 5-year horizon                 1.77385     1.77385    PASS
+NPV ratio, T=5, 5-year horizon                 1.08988     1.08988    PASS
+NPV ratio, T=10, 5-year horizon                0.89469     0.89469    PASS
+two kernels agree (max |dW|)                   0.00000     0.00000    PASS
+bridge cost, T=5                               0.01421     0.01421    PASS
+bridge cost, T=10                              0.03034     0.03034    PASS
+coverage kernel nests at K0=0                  0.00000     0.00000    PASS
+quality floor value, no coverage               0.01572     0.01574    PASS
+quality floor value, K0=0.02                   0.00269     0.00270    PASS
+------------------------------------------------------------------------------
+24/24 passed
