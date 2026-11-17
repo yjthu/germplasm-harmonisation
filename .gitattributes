@@ -1,0 +1,7 @@
+# Keep the repository byte-stable across platforms: text is stored and checked
+# out with LF, so a re-run on Windows or Linux differs only where the numbers do.
+* text=auto eol=lf
+
+*.png binary
+*.pdf binary
+*.npy binary

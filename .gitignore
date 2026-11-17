@@ -1,13 +1,13 @@
 # Working files that are not part of the replication package
 _logs/
 _numbers.json
-_A9_W.npy
 _probe_cond.py
 _collect.py
 _run_all.py
+_A9_W.npy
 
-# Built artefacts that the README regenerates
-Paper_A/*.docx
+# The manuscript and its build tooling are submitted separately
+Paper_A/
 
 # Python / OS noise
 __pycache__/
