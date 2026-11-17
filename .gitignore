@@ -1,10 +1,6 @@
-# Working files that are not part of the replication package
-_logs/
-_numbers.json
-_probe_cond.py
-_collect.py
-_run_all.py
+# Generated at run time
 _A9_W.npy
+_logs/
 
 # The manuscript and its build tooling are submitted separately
 Paper_A/

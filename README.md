@@ -55,7 +55,13 @@ All three read only the committed CSVs in `results/` and write into `figures/`. 
 
 ## 3. Full reproduction from scratch
 
-Run in this order. Runtimes are wall clock on one desktop machine with eight jobs in parallel, so they are inflated by contention; a single script run alone is usually faster.
+```bash
+python code/run_all.py                 # all 19 scripts, then the figures; ~7 min
+python code/run_all.py -j 4            # fewer parallel jobs
+python code/run_all.py A16_size.py     # a single script
+```
+
+Or run the scripts by hand, in this order. Runtimes are wall clock on one desktop machine with eight jobs in parallel, so they are inflated by contention; a single script run alone is usually faster.
 
 | # | Script (in `code/`) | Produces | Feeds | Time |
 |---|---|---|---|---|
