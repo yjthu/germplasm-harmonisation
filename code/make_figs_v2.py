@@ -169,13 +169,13 @@ a.annotate(f'trough $c$={agg.c[j]:.2f}', xy=(agg.c[j], agg.W[j]),
 
 b = axs[0, 1]
 b.axhline(0, color='k', lw=0.5)
-b.plot(dec.c, -dec.pool, color=C['neg'], label='pool dilution (loss)')
-b.plot(dec.c, dec.penalty, color=C['pos'], label='misalignment relief (gain)')
+b.plot(dec.c, -dec.pool, color=C['neg'], label=r'pool dilution, $-P$')
+b.plot(dec.c, -dec.distance, color='#777', lw=1.0, label=r'distance feedback, $-D$')
+b.plot(dec.c, dec.relief, color=C['pos'], label=r'relief, $G$')
 b.plot(dec.c, dec.analytic, color='k', lw=1.3, ls='--', label=r'net $dW/dc$')
-b.plot(dec.c, dec.numeric, 'o', ms=2.2, color='#777', label='numerical')
 b.set_xlabel('Compatibility investment, $c$')
 b.set_ylabel(r'marginal effect (M RMB / unit $c$)')
-plabel(b, 'b', 'Two marginal channels')
+plabel(b, 'b', 'Three marginal terms')
 b.legend(frameon=False, loc='upper left', handlelength=1.4)
 k = float(np.interp(0.0, dec.analytic.values, dec.c.values))  # 真零点，不是网格最近点
 b.axvline(k, color='#999', lw=0.6, ls=':')

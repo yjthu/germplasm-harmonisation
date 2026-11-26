@@ -18,12 +18,14 @@ A6_decomp.py — 通道分解（跨 seed 汇总）+ (γ, λ) 政策相图。
 于是
 
     dW/dc = Π'(c) + A'(c)
-          = β Σ_t n_t[λ + (1−2λ)ρ_t] ∂S_t/∂c      （池通道：稀释，≤0）
-          + γ Σ_t n_t ρ_t [ d_t − (1−c) ∂d_t/∂c ]  （错配通道：解除，≥0）
+          = β Σ_t n_t[λ + (1−λ)ρ_t] ∂S_t/∂c          （P：池质量构成反馈）
+          + γ Σ_t n_t ρ_t d_t                        （G：解除错配的直接收益）
+          − γ(1−c) Σ_t n_t ρ_t ∂d_t/∂c               （D：质心的距离反馈）
 
-两项在 c=0 处的相对大小决定 W 是否一开始下降：
-    错配通道 ∝ γ × 既有采纳深度（ρ 大 ⇒ 低 γ ⇒ 占优）
-    池通道   ∝ 低质企业的进入速度（高 γ 时被排斥在外 ⇒ 一旦放开就涌入 ⇒ 占优）
+三项在 c=0 处的相对大小决定 W 是否一开始下降。P 的符号由"边际进入者的
+质量是否低于它进入的那个池"决定，D 的符号由"新进入者是否把质心推远"决定，
+只有 G 恒为非负。注意 D 在本标定下不为零：距离本身不动，但采纳构成在变，
+质心随之移动，所以 ∂d/∂c ≠ 0。
 """
 import os
 import numpy as np
@@ -84,12 +86,14 @@ for k in range(1, len(C) - 1, 10):
     dddc = (D[k + 1] - D[k - 1]) / h
     pool = BETA * sum(W_CN[t] * (0.3 + 0.7 * R[k, t]) * dSdc[t]
                       for t in range(3))
-    pen = 0.45 * sum(W_CN[t] * R[k, t] * (D[k, t] - (1 - c) * dddc[t])
-                     for t in range(3))
+    # 三项分解：G 是解除错配的直接收益，D 是采纳构成改变导致质心移动的反馈
+    relief = 0.45 * sum(W_CN[t] * R[k, t] * D[k, t] for t in range(3))
+    dist = -0.45 * (1 - c) * sum(W_CN[t] * R[k, t] * dddc[t] for t in range(3))
     num = (W[k + 1] - W[k - 1]) / h
-    rows.append({'c': c, 'pool': pool, 'penalty': pen,
-                 'analytic': pool + pen, 'numeric': num,
-                 'dip_frac': (pen / -pool) if pool < 0 else np.nan})
+    rows.append({'c': c, 'pool': pool, 'relief': relief, 'distance': dist,
+                 'penalty': relief + dist,
+                 'analytic': pool + relief + dist, 'numeric': num,
+                 'dip_frac': ((relief + dist) / -pool) if pool < 0 else np.nan})
 d = pd.DataFrame(rows)
 print(d.round(4).to_string(index=False))
 print(f'\n  最大偏差 = {np.abs(d.analytic-d.numeric).max():.2e}')
