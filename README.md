@@ -136,7 +136,7 @@ Tested on Python 3.13 and 3.14 with numpy 2.4, pandas 2.3 and matplotlib 3.10 (W
 
 <https://github.com/yjthu/germplasm-harmonisation>
 
-Correspondence: Zhongwei He (hzw28@126.com), Shan Pei (peishan113@163.com), Jun Yan (yanjun@cau.edu.cn).
+Correspondence: please open an issue in this repository or contact the corresponding author at the address given in the published paper.
 
 ## 9. License and citation
 
