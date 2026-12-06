@@ -137,3 +137,13 @@ Tested on Python 3.13 and 3.14 with numpy 2.4, pandas 2.3 and matplotlib 3.10 (W
 <https://github.com/yjthu/germplasm-harmonisation>
 
 Correspondence: Zhongwei He (hzw28@126.com), Shan Pei (peishan113@163.com), Jun Yan (yanjun@cau.edu.cn).
+
+## 9. License and citation
+
+**Code** (`code/`, including the three kernels and `model/`) is released under the MIT License; the full text is in [`LICENSE`](LICENSE).
+
+**Data and figures** (`results/*.csv`, `expected/*`, `figures/*`) are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reuse in derivative work must cite the paper and this repository.
+
+**Version.** This README describes release `v1.0.0`. Cite the tagged release rather than `main` when you need the exact numbers quoted in the manuscript: `https://github.com/yjthu/germplasm-harmonisation/tree/v1.0.0`.
+
+**Citation.** Machine-readable metadata is in [`CITATION.cff`](CITATION.cff); GitHub's "Cite this repository" button reads it. The paper itself is the primary citation; this repository is the supporting artifact.

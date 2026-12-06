@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+type: software
+title: "Replication package for 'Beyond the data silo trap: a transition-welfare analysis of germplasm harmonisation in fragmented seed systems'"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/yjthu/germplasm-harmonisation"
+keywords:
+  - germplasm harmonisation
+  - seed systems
+  - transition welfare
+  - data silos
+  - reproducibility
+abstract: >-
+  Code, committed inputs and numerical outputs reproducing every number, table
+  and figure in the paper and its Supplementary Information. The package is
+  self-contained and passes a 24-check end-to-end verification in about 90 s.
+authors:
+  - family-names: "He"
+    given-names: "Zhongwei"
+    email: "hzw28@126.com"
+  - family-names: "Pei"
+    given-names: "Shan"
+    email: "peishan113@163.com"
+  - family-names: "Yan"
+    given-names: "Jun"
+    email: "yanjun@cau.edu.cn"
