@@ -17,12 +17,15 @@ abstract: >-
   and figure in the paper and its Supplementary Information. The package is
   self-contained and passes a 24-check end-to-end verification in about 90 s.
 authors:
-  - family-names: "He"
-    given-names: "Zhongwei"
-    email: "hzw28@126.com"
+  - family-names: "Zhou"
+    given-names: "Meng"
+  - family-names: "Peng"
+    given-names: "Jiaqi"
   - family-names: "Pei"
     given-names: "Shan"
     email: "peishan113@163.com"
   - family-names: "Yan"
     given-names: "Jun"
-    email: "yanjun@cau.edu.cn"
+  - family-names: "He"
+    given-names: "Zhongwei"
+    email: "hzw28@126.com"
